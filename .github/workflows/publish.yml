@@ -31,6 +31,11 @@ jobs:
         with:
           path: _site
 
+      # The deploy step can run before GitHub lists the artifact uploaded above
+      # (actions/deploy-pages issue 451), which fails the deploy. Wait first.
+      - name: Wait for the uploaded artifact to be listed
+        run: sleep 30
+
       - name: Deploy to GitHub Pages
         id: deployment
         uses: actions/deploy-pages@v4
