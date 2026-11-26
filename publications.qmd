@@ -24,24 +24,26 @@ title: "Publications"
 
 7. W. Jaleel, **M.R. Rownak**, A. Hanif, S.G. Bhatti, & Q. Ahmed (2026). "Sequence Aware Soft Actor-Critic Control Agents for Series Electrified Powertrain." *2026 American Control Conference (ACC)*, pp. 3079-3084. [arXiv:2508.04874](https://arxiv.org/abs/2508.04874)
 
+8. N. Suresh, W. Jaleel, **M.R. Rownak**, A. Hanif, Q. Ahmed, X. Song, H. Li, M.Q. Fahim, H. Anwar, & D.D. Le (2026). "A Physics-Informed Aging Model and Control Framework for Long-Term Selective Catalytic Reduction Catalyst Degradation." *Accepted, Journal of Dynamic Systems, Measurement and Control*, article e70001 (in press). doi:10.1002/jdsm.70001
+
 ## First-Author: Human Reliability & Optimization
 
-8. **M.R. Rownak**, X. Diao, & C. Smidts (2024). "Human Reliability Under Physical Security Threats: Modeling and Experimental Design." In *IEEE RAMS 2024*, pp. 1-6.
+9. **M.R. Rownak**, X. Diao, & C. Smidts (2024). "Human Reliability Under Physical Security Threats: Modeling and Experimental Design." In *IEEE RAMS 2024*, pp. 1-6.
 
-9. **M.R. Rownak** (2023). *Uncertainty in Multi-Objective Optimization: Weighted Entropy and Partition-Based Uncertainty Reduction.* Master's Thesis, The Ohio State University.
+10. **M.R. Rownak** (2023). *Uncertainty in Multi-Objective Optimization: Weighted Entropy and Partition-Based Uncertainty Reduction.* Master's Thesis, The Ohio State University.
 
 ## Co-Authored: Nuclear Safety & Sensor Systems
 
-10. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2025). "A multiple-criteria sensor selection framework based on qualitative physical models." *Advanced Engineering Informatics*, 65, 103228.
+11. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2025). "A multiple-criteria sensor selection framework based on qualitative physical models." *Advanced Engineering Informatics*, 65, 103228.
 
-11. X. Diao, **M.R. Rownak**, & C. Smidts (2024). "Design and Implementation of a Virtual Reality Environment for Human Reliability Assessment Under Physical Security Threats." *PBNC 2024*, pp. 716-725.
+12. X. Diao, **M.R. Rownak**, & C. Smidts (2024). "Design and Implementation of a Virtual Reality Environment for Human Reliability Assessment Under Physical Security Threats." *PBNC 2024*, pp. 716-725.
 
-12. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2023). "Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems." *13th NPIC&HMIT*, pp. 1568-1577.
+13. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2023). "Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems." *13th NPIC&HMIT*, pp. 1568-1577.
 
-13. S.A. Olatubosun, **M.R. Rownak**, Y. Zhao, C. Smidts, & A. Shafieezadeh (2022). "Human reliability assessment for physical security: human responses under extreme threats." In *PSAM 16*, Honolulu, HI.
+14. S.A. Olatubosun, **M.R. Rownak**, Y. Zhao, C. Smidts, & A. Shafieezadeh (2022). "Human reliability assessment for physical security: human responses under extreme threats." In *PSAM 16*, Honolulu, HI.
 
 ## Co-Authored: Nanoscale Heat Transfer (Undergraduate)
 
-14. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
+15. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
 
-15. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
+16. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
