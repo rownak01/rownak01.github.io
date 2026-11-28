@@ -25,6 +25,9 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 
 ## Professional Experience
 
+### Graduate Fellow, Dept. of Mechanical and Aerospace Engineering
+*The Ohio State University, Center for Automotive Research* | Aug 2026 to Present
+
 ### Powertrain and Electrification Controls (PTEC) Intern
 *Cummins Inc.* | May 2026 to Aug 2026 | Columbus, IN
 
@@ -34,7 +37,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 - Formulated a dynamic-programming framework to compute the fuel-optimal energy-management strategy for a Class 8 power-split hybrid powertrain, serving as the optimal benchmark for evaluating real-time hybrid controllers.
 
 ### Graduate Research Associate
-*The Ohio State University, Center for Automotive Research* | Jan 2024 to Dec 2025, Aug 2026 to Present
+*The Ohio State University, Center for Automotive Research* | Jan 2024 to Dec 2025
 
 - Designed **physics-aware deep reinforcement learning** (SAC, PPO, GRPO) frameworks for hybrid-electric powertrain energy management, achieving fuel consumption within 1.1 to 4.8% of the dynamic programming optimum while reducing battery degradation by up to 88%.
 - Developed a **Physics-Informed Transformer Model** for battery capacity fade prediction, reducing estimation error to 2.96% across 17 cells from 5 experimental datasets.
