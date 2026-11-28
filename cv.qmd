@@ -28,6 +28,8 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 ### Graduate Fellow, Dept. of Mechanical and Aerospace Engineering
 *The Ohio State University, Center for Automotive Research* | Aug 2026 to Present
 
+- Extended the critic-free A-GRPO method to **multi-objective control**: a single preference-conditioned policy, trained in one run, covers the trade-off front across six costs including fuel, aging and emissions; preprint under review.
+
 ### Powertrain and Electrification Controls (PTEC) Intern
 *Cummins Inc.* | May 2026 to Aug 2026 | Columbus, IN
 
@@ -43,7 +45,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 - Developed a **Physics-Informed Transformer Model** for battery capacity fade prediction, reducing estimation error to 2.96% across 17 cells from 5 experimental datasets.
 - Built and validated **physics-based aging models** for battery, electric machine, and aftertreatment system, integrated into a forward-looking MATLAB/Simulink powertrain simulator.
 - Created a **Dynamic Programming** benchmarking framework to evaluate RL policy quality and generate expert trajectories for accelerated training.
-- Proposed a **critic-free policy optimization** method (A-GRPO) using Transformer policies and trajectory-level advantage ranking for long-horizon constrained control.
+- Proposed Advantage-Ranked Group Relative Policy Optimization (A-GRPO), a **critic-free policy optimization** method using Transformer policies and trajectory-level advantage ranking for long-horizon constrained control.
 - Demonstrated **embedded controller deployment** of trained RL policies on a Speedgoat real-time target in a controller hardware-in-the-loop (C-HIL) testbench (plant: dSPACE SCALEXIO, communication: CAN), reproducing training-time control behavior across 12 deployment runs with less than 1.34% fuel error.
 - Collaborated with **Cummins Inc.** engineers through **weekly technical meetings** and quarterly milestone reviews, covering model validation and progress reporting.
 
