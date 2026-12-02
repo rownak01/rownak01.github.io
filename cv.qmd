@@ -28,7 +28,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 ### Graduate Fellow, Dept. of Mechanical and Aerospace Engineering
 *The Ohio State University, Center for Automotive Research* | Aug 2026 to Present
 
-- Extended the critic-free A-GRPO method to **multi-objective control**: a single preference-conditioned policy, trained in one run, covers the trade-off front across six costs including fuel, aging and emissions; preprint under review.
+- Extended the critic-free A-GRPO method to **multi-objective control**: a single preference-conditioned policy, trained in one run, covers the trade-off front across six costs including fuel, aging and emissions; accepted by IEEE Control Systems Letters.
 
 ### Powertrain and Electrification Controls (PTEC) Intern
 *Cummins Inc.* | May 2026 to Aug 2026 | Columbus, IN

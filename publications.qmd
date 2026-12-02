@@ -14,7 +14,7 @@ title: "Publications"
 
 3. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control." *Accepted, 2026 65th IEEE Conference on Decision and Control (CDC).* [arXiv:2608.15359](https://arxiv.org/abs/2608.15359)
 
-4. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control." *Preprint, under review.* [arXiv:2610.41884](https://arxiv.org/abs/2610.41884)
+4. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control." *Accepted, IEEE Control Systems Letters (L-CSS).* [arXiv:2610.41884](https://arxiv.org/abs/2610.41884)
 
 5. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nelson (2025). "Robustness and Sensitivity of Aging Models for Batteries and Electric Machines in Heavy-Duty Electrified Powertrains." In *IEEE ITEC 2025.*
 
