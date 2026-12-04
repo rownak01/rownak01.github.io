@@ -8,13 +8,13 @@ title: "Publications"
 
 ## First-Author: Electrified Powertrains & AI/ML
 
-1. **M.R. Rownak**, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q. Ahmed (2026). "Physics-Aware Deep Reinforcement Learning for Energy and Aging Management in Electrified Powertrains." *Accepted, IEEE Transactions on Transportation Electrification.*
+1. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control." *Accepted, IEEE Control Systems Letters (L-CSS).* [arXiv:2610.41884](https://arxiv.org/abs/2610.41884)
 
-2. **M.R. Rownak**, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, W. Jaleel, M. Nelson, & Q. Ahmed (2026). "Learning Battery Aging Dynamics Using Physics-Informed Transformer." *IEEE Transactions on Transportation Electrification*, vol. 12, no. 2, pp. 3792-3804, April 2026. [doi:10.1109/TTE.2026.3658446](https://doi.org/10.1109/TTE.2026.3658446)
+2. **M.R. Rownak**, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q. Ahmed (2026). "Physics-Aware Deep Reinforcement Learning for Energy and Aging Management in Electrified Powertrains." *Accepted, IEEE Transactions on Transportation Electrification.*
 
-3. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control." *Accepted, 2026 65th IEEE Conference on Decision and Control (CDC).* [arXiv:2608.15359](https://arxiv.org/abs/2608.15359)
+3. **M.R. Rownak**, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, W. Jaleel, M. Nelson, & Q. Ahmed (2026). "Learning Battery Aging Dynamics Using Physics-Informed Transformer." *IEEE Transactions on Transportation Electrification*, vol. 12, no. 2, pp. 3792-3804, April 2026. [doi:10.1109/TTE.2026.3658446](https://doi.org/10.1109/TTE.2026.3658446)
 
-4. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control." *Accepted, IEEE Control Systems Letters (L-CSS).* [arXiv:2610.41884](https://arxiv.org/abs/2610.41884)
+4. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control." *Accepted, 2026 65th IEEE Conference on Decision and Control (CDC).* [arXiv:2608.15359](https://arxiv.org/abs/2608.15359)
 
 5. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nelson (2025). "Robustness and Sensitivity of Aging Models for Batteries and Electric Machines in Heavy-Duty Electrified Powertrains." In *IEEE ITEC 2025.*
 
@@ -22,9 +22,9 @@ title: "Publications"
 
 ## Co-Authored: Electrified Powertrains
 
-7. W. Jaleel, **M.R. Rownak**, A. Hanif, S.G. Bhatti, & Q. Ahmed (2026). "Sequence Aware Soft Actor-Critic Control Agents for Series Electrified Powertrain." *2026 American Control Conference (ACC)*, pp. 3079-3084. [arXiv:2508.04874](https://arxiv.org/abs/2508.04874)
+7. N. Suresh, W. Jaleel, **M.R. Rownak**, A. Hanif, Q. Ahmed, X. Song, H. Li, M.Q. Fahim, H. Anwar, & D.D. Le (2026). "A Physics-Informed Aging Model and Control Framework for Long-Term Selective Catalytic Reduction Catalyst Degradation." *Accepted, Journal of Dynamic Systems, Measurement and Control*, article e70001 (in press). doi:10.1002/jdsm.70001
 
-8. N. Suresh, W. Jaleel, **M.R. Rownak**, A. Hanif, Q. Ahmed, X. Song, H. Li, M.Q. Fahim, H. Anwar, & D.D. Le (2026). "A Physics-Informed Aging Model and Control Framework for Long-Term Selective Catalytic Reduction Catalyst Degradation." *Accepted, Journal of Dynamic Systems, Measurement and Control*, article e70001 (in press). doi:10.1002/jdsm.70001
+8. W. Jaleel, **M.R. Rownak**, A. Hanif, S.G. Bhatti, & Q. Ahmed (2026). "Sequence Aware Soft Actor-Critic Control Agents for Series Electrified Powertrain." *2026 American Control Conference (ACC)*, pp. 3079-3084. [arXiv:2508.04874](https://arxiv.org/abs/2508.04874)
 
 ## First-Author: Human Reliability & Optimization
 
@@ -44,6 +44,6 @@ title: "Publications"
 
 ## Co-Authored: Nanoscale Heat Transfer (Undergraduate)
 
-15. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
+15. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
 
-16. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
+16. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
