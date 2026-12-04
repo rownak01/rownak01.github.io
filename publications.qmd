@@ -47,3 +47,9 @@ title: "Publications"
 15. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
 
 16. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
+
+## Patent Applications (Named Inventor)
+
+- **[WO 2025/230967 A1](https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2025230967)**: "System, Method, and Computer-Program Product for Establishing Virtual Reality (VR) Environments for Human Reliability Assessment for Physical Security." International (PCT) patent application. Applicant: Ohio State Innovation Foundation. Published November 6, 2025.
+
+- **[WO 2025/019393 A2](https://patentscope.wipo.int/search/en/detail.jsf?docId=WO2025019393)**: "Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems." International (PCT) patent application. Applicant: Ohio State Innovation Foundation. Published January 23, 2025.

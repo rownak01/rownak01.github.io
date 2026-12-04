@@ -104,6 +104,13 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 
 ---
 
+## Patent Applications (Named Inventor)
+
+- **WO 2025/230967 A1**: System, Method, and Computer-Program Product for Establishing Virtual Reality (VR) Environments for Human Reliability Assessment for Physical Security. International (PCT) patent application, Ohio State Innovation Foundation. Published November 6, 2025.
+- **WO 2025/019393 A2**: Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems. International (PCT) patent application, Ohio State Innovation Foundation. Published January 23, 2025.
+
+---
+
 ## Awards
 
 - Graduate Fellow Award, Dept. of Mechanical and Aerospace Engineering, The Ohio State University (Autumn 2026)
