@@ -82,7 +82,8 @@ M.R. Rownak, S.G. Bhatti, & Q. Ahmed<br>
 ::: {.g-col-12 .g-col-md-9}
 **Physics-Aware Deep Reinforcement Learning for Energy and Aging Management in Electrified Powertrains**<br>
 M.R. Rownak, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q. Ahmed<br>
-*IEEE Transactions on Transportation Electrification*, 2026 (accepted)
+*IEEE Transactions on Transportation Electrification*, 2026 (early access).
+[doi:10.1109/TTE.2026.3691278](https://doi.org/10.1109/TTE.2026.3691278)
 :::
 :::
 
@@ -118,6 +119,7 @@ M.R. Rownak, S.G. Bhatti, & Q. Ahmed<br>
 **Robustness and Sensitivity of Aging Models for Batteries and Electric Machines in Heavy-Duty Electrified Powertrains**<br>
 M.R. Rownak, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nelson<br>
 *IEEE ITEC 2025*, Anaheim, CA.
+[doi:10.1109/ITEC63604.2025.11097973](https://doi.org/10.1109/ITEC63604.2025.11097973)
 :::
 :::
 
@@ -129,6 +131,7 @@ M.R. Rownak, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nels
 **Powertrain Components Aging Model Selection for Energy Efficient Vehicles: Selection Strategy and Challenges**<br>
 M.R. Rownak, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D. Le, & M. Nelson<br>
 *SAE WCX 2025*, Detroit, MI.
+[doi:10.4271/2025-01-8541](https://doi.org/10.4271/2025-01-8541)
 :::
 :::
 

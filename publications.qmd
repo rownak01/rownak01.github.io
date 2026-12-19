@@ -10,15 +10,15 @@ title: "Publications"
 
 1. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control." *IEEE Control Systems Letters*, early access. [doi:10.1109/LCSYS.2026.3763071](https://doi.org/10.1109/LCSYS.2026.3763071) | [arXiv:2610.41884](https://arxiv.org/abs/2610.41884)
 
-2. **M.R. Rownak**, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q. Ahmed (2026). "Physics-Aware Deep Reinforcement Learning for Energy and Aging Management in Electrified Powertrains." *Accepted, IEEE Transactions on Transportation Electrification.*
+2. **M.R. Rownak**, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q. Ahmed (2026). "Physics-Aware Deep Reinforcement Learning for Energy and Aging Management in Electrified Powertrains." *IEEE Transactions on Transportation Electrification*, early access. [doi:10.1109/TTE.2026.3691278](https://doi.org/10.1109/TTE.2026.3691278)
 
 3. **M.R. Rownak**, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, W. Jaleel, M. Nelson, & Q. Ahmed (2026). "Learning Battery Aging Dynamics Using Physics-Informed Transformer." *IEEE Transactions on Transportation Electrification*, vol. 12, no. 2, pp. 3792-3804, April 2026. [doi:10.1109/TTE.2026.3658446](https://doi.org/10.1109/TTE.2026.3658446)
 
 4. **M.R. Rownak**, S.G. Bhatti, & Q. Ahmed (2026). "Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control." *2026 65th IEEE Conference on Decision and Control (CDC)*, Dec. 2026, pp. 9201-9208. [arXiv:2608.15359](https://arxiv.org/abs/2608.15359)
 
-5. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nelson (2025). "Robustness and Sensitivity of Aging Models for Batteries and Electric Machines in Heavy-Duty Electrified Powertrains." In *IEEE ITEC 2025.*
+5. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D.D. Le, & M. Nelson (2025). "Robustness and Sensitivity of Aging Models for Batteries and Electric Machines in Heavy-Duty Electrified Powertrains." In *IEEE ITEC 2025*, pp. 1-6. [doi:10.1109/ITEC63604.2025.11097973](https://doi.org/10.1109/ITEC63604.2025.11097973)
 
-6. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D. Le, & M. Nelson (2025). "Powertrain Components Aging Model Selection for Energy Efficient Vehicles: Selection Strategy and Challenges." *SAE WCX 2025.*
+6. **M.R. Rownak**, A. Hanif, Q. Ahmed, M.Q. Fahim, H. Anwar, H. Li, D. Le, & M. Nelson (2025). "Powertrain Components Aging Model Selection for Energy Efficient Vehicles: Selection Strategy and Challenges." *SAE WCX 2025.* [doi:10.4271/2025-01-8541](https://doi.org/10.4271/2025-01-8541)
 
 ## Co-Authored: Electrified Powertrains
 
@@ -28,25 +28,25 @@ title: "Publications"
 
 ## First-Author: Human Reliability & Optimization
 
-9. **M.R. Rownak**, X. Diao, & C. Smidts (2024). "Human Reliability Under Physical Security Threats: Modeling and Experimental Design." In *IEEE RAMS 2024*, pp. 1-6.
+9. **M.R. Rownak**, X. Diao, & C. Smidts (2024). "Human Reliability Under Physical Security Threats: Modeling and Experimental Design." In *IEEE RAMS 2024*, pp. 1-6. [doi:10.1109/RAMS51492.2024.10457692](https://doi.org/10.1109/RAMS51492.2024.10457692)
 
 10. **M.R. Rownak** (2023). *Uncertainty in Multi-Objective Optimization: Weighted Entropy and Partition-Based Uncertainty Reduction.* Master's Thesis, The Ohio State University.
 
 ## Co-Authored: Nuclear Safety & Sensor Systems
 
-11. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2025). "A multiple-criteria sensor selection framework based on qualitative physical models." *Advanced Engineering Informatics*, 65, 103228.
+11. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2025). "A multiple-criteria sensor selection framework based on qualitative physical models." *Advanced Engineering Informatics*, 65, 103228. [doi:10.1016/j.aei.2025.103228](https://doi.org/10.1016/j.aei.2025.103228)
 
-12. X. Diao, **M.R. Rownak**, & C. Smidts (2024). "Design and Implementation of a Virtual Reality Environment for Human Reliability Assessment Under Physical Security Threats." *PBNC 2024*, pp. 716-725.
+12. X. Diao, **M.R. Rownak**, & C. Smidts (2024). "Design and Implementation of a Virtual Reality Environment for Human Reliability Assessment Under Physical Security Threats." *PBNC 2024*, pp. 716-725. [doi:10.13182/PBNC24-45147](https://doi.org/10.13182/PBNC24-45147)
 
-13. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2023). "Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems." *13th NPIC&HMIT*, pp. 1568-1577.
+13. X. Diao, **M.R. Rownak**, S. Olatubosun, P.K. Vaddi, & C. Smidts (2023). "Selection Criteria for Optimal Sensor Placement in Online Monitoring Systems." *13th NPIC&HMIT*, pp. 1568-1577. [doi:10.13182/NPICHMIT23-41221](https://doi.org/10.13182/NPICHMIT23-41221)
 
 14. S.A. Olatubosun, **M.R. Rownak**, Y. Zhao, C. Smidts, & A. Shafieezadeh (2022). "Human reliability assessment for physical security: human responses under extreme threats." In *PSAM 16*, Honolulu, HI.
 
 ## Co-Authored: Nanoscale Heat Transfer (Undergraduate)
 
-15. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.*
+15. S. Paul, **M.R. Rownak**, & M.N. Hasan (2020). "Molecular dynamics study on the effect of hydrophilicity on thin film evaporation over biphilic surface." *Proc. IMechE Part N: J. Nanomaterials, Nanoengineering and Nanosystems.* [doi:10.1177/2397791420946639](https://doi.org/10.1177/2397791420946639)
 
-16. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300.
+16. M.N. Hasan, S. Paul, **M.R. Rownak**, & C. Akhter (2019). "Atomic insights of thin-film evaporation over biphilic surfaces." *Heat Transfer: Asian Research*, 48, 4283-4300. [doi:10.1002/htj.21592](https://doi.org/10.1002/htj.21592)
 
 ## Patent Applications (Named Inventor)
 
