@@ -65,6 +65,18 @@ I'm completing my Ph.D. in **December 2026**. Going forward, I will keep working
 
 ::: {.grid}
 ::: {.g-col-12 .g-col-md-3}
+![](images/papers/lcss26.png){fig-alt="Trade-off front between catalyst aging and tailpipe NOx across 32 preference settings"}
+:::
+::: {.g-col-12 .g-col-md-9}
+**Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control**<br>
+M.R. Rownak, S.G. Bhatti, & Q. Ahmed<br>
+*IEEE Control Systems Letters*, 2026 (early access).
+[doi:10.1109/LCSYS.2026.3763071](https://doi.org/10.1109/LCSYS.2026.3763071)
+:::
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-3}
 ![](images/papers/padrl.png){fig-alt="Pareto trade-off across PA-SAC variants"}
 :::
 ::: {.g-col-12 .g-col-md-9}
@@ -83,6 +95,18 @@ M.R. Rownak, W. Jaleel, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, M. Nelson, & Q.
 M.R. Rownak, A. Hanif, M.Q. Fahim, D.D. Le, H. Anwar, W. Jaleel, M. Nelson, & Q. Ahmed<br>
 *IEEE Transactions on Transportation Electrification*, vol. 12, no. 2, pp. 3792–3804, 2026.
 [doi:10.1109/TTE.2026.3658446](https://doi.org/10.1109/TTE.2026.3658446)
+:::
+:::
+
+::: {.grid}
+::: {.g-col-12 .g-col-md-3}
+![](images/papers/cdc26.png){fig-alt="Terminal-constraint feasibility rate during training: A-GRPO versus PPO-Lagrangian"}
+:::
+::: {.g-col-12 .g-col-md-9}
+**Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control**<br>
+M.R. Rownak, S.G. Bhatti, & Q. Ahmed<br>
+*IEEE Conference on Decision and Control (CDC)*, Dec. 2026, pp. 9201-9208.
+[arXiv:2608.15359](https://arxiv.org/abs/2608.15359)
 :::
 :::
 
