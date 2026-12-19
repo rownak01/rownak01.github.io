@@ -146,11 +146,23 @@ details summary::before {
 
 details[open] summary::before { content: "▾ "; }
 
-/* Photo inside a News item: modest width, never wider than the column. */
-img.news-photo {
-  width: 100%;
-  max-width: 460px;
+/* Thumbnail photo inside a News item: floats to the right of the text and opens the full photo. */
+img.news-thumb {
+  float: right;
+  width: 170px;
   height: auto;
   border-radius: 3px;
-  margin: 0.5em 0 0.6em 0;
+  margin: 0.35em 0 0.4em 1em;
+}
+
+.news-clear {
+  display: block;
+  clear: both;
+}
+
+@media (max-width: 575px) {
+  img.news-thumb {
+    width: 110px;
+    margin-left: 0.7em;
+  }
 }
