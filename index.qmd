@@ -21,11 +21,11 @@ about:
 
 ## About Me
 
-I'm a PhD candidate in Mechanical Engineering at [Ohio State's Center for Automotive Research](https://car.osu.edu/), advised by [Dr. Qadeer Ahmed](https://car.osu.edu/people/ahmed.358). My research uses reinforcement learning and physics-informed deep learning to build controllers for hybrid-electric powertrains that reduce fuel consumption while extending the life of the battery, electric machine, and aftertreatment system.
+I completed my Ph.D. in Mechanical Engineering at [Ohio State's Center for Automotive Research](https://car.osu.edu/) in **December 2026**, advised by [Dr. Qadeer Ahmed](https://car.osu.edu/people/ahmed.358). My research uses reinforcement learning and physics-informed deep learning to build controllers for hybrid-electric powertrains that reduce fuel consumption while extending the life of the battery, electric machine, and aftertreatment system.
 
-My PhD work is in collaboration with [Cummins Inc.](https://www.cummins.com/), where I interned in the Powertrain and Electrification Controls (PTEC) group during summer 2026.
+My PhD work was in collaboration with [Cummins Inc.](https://www.cummins.com/), where I interned in the Powertrain and Electrification Controls (PTEC) group during summer 2026.
 
-I'm completing my Ph.D. in **December 2026**. Going forward, I will keep working on **learning-based control, energy management, and health-aware operation of vehicle systems**.
+Going forward, I will keep working on **learning-based control, energy management, and health-aware operation of vehicle systems**.
 
 ---
 
@@ -39,10 +39,11 @@ I'm completing my Ph.D. in **December 2026**. Going forward, I will keep working
 
 ## News
 
+- I completed my Ph.D. in Mechanical Engineering at The Ohio State University (December 2026).
 - [![](images/cdc26_talk.jpg){.news-thumb fig-alt="Presenting the A-GRPO paper at IEEE CDC 2026 in Honolulu"}](images/cdc26_talk.jpg){.news-thumb-link title="Open the full photo"}I presented our paper *Ranking-Augmented On-Policy Optimization with Adaptive Advantage-Normalization for Constrained Control* at the *2026 IEEE Conference on Decision and Control (CDC)* in Honolulu, Hawaii (December 2026). It is published in the conference proceedings, pp. 9201-9208, and the preprint is on arXiv: [arXiv:2608.15359](https://arxiv.org/abs/2608.15359).<span class="news-clear"></span>
 - Our paper *Preference-Conditioned Group-Relative Policy Optimization for Terminally Constrained Multi-Objective Control* was accepted by *IEEE Control Systems Letters (L-CSS)* (November 2026) and is now available on IEEE Xplore in early access: [doi:10.1109/LCSYS.2026.3763071](https://doi.org/10.1109/LCSYS.2026.3763071). The preprint is on arXiv: [arXiv:2610.41884](https://arxiv.org/abs/2610.41884).
-- I am a **Graduate Fellow** in the Mechanical and Aerospace Engineering department at Ohio State for Autumn 2026.
-- I completed my Powertrain and Electrification Controls (PTEC) internship at [Cummins](https://www.cummins.com/) in August 2026 and am back at the Center for Automotive Research.
+- I was a **Graduate Fellow** in the Mechanical and Aerospace Engineering department at Ohio State for Autumn 2026.
+- I completed my Powertrain and Electrification Controls (PTEC) internship at [Cummins](https://www.cummins.com/) in August 2026 and returned to the Center for Automotive Research.
 - I am now a peer reviewer for *IEEE Transactions on Transportation Electrification*, *IEEE ITEC*, and the *23rd IFAC World Congress*.
 - I interned at [Cummins](https://www.cummins.com/) over summer 2026 in the Powertrain and Electrification Controls (PTEC) group, working on adaptive cruise control modeling and simulation for heavy-duty electric vehicles.
 - Our paper *Physics-Aware Deep Reinforcement Learning for Energy and Aging Management* was accepted at *IEEE Transactions on Transportation Electrification* (May 2026) and is now available on IEEE Xplore in early access: [doi:10.1109/TTE.2026.3691278](https://doi.org/10.1109/TTE.2026.3691278).

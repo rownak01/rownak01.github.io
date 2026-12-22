@@ -10,7 +10,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 
 **The Ohio State University** | Columbus, OH
 
-- Ph.D. in Mechanical Engineering | Jan 2024 to Dec 2026 (expected)
+- Ph.D. in Mechanical Engineering | Jan 2024 to Dec 2026
   - Dissertation: *Aging-Aware Learning-Based Control for Electrified Powertrains*
   - Advisor: [Dr. Qadeer Ahmed](https://car.osu.edu/people/ahmed.358)
 - M.S. in Mechanical Engineering | Dec 2023
@@ -26,7 +26,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 ## Professional Experience
 
 ### Graduate Fellow, Dept. of Mechanical and Aerospace Engineering
-*The Ohio State University, Center for Automotive Research* | Aug 2026 to Present
+*The Ohio State University, Center for Automotive Research* | Aug 2026 to Dec 2026
 
 - Extended the critic-free A-GRPO method to **multi-objective control**: a single preference-conditioned policy, trained in one run, covers the trade-off front across six costs including fuel, aging and emissions; published in IEEE Control Systems Letters (early access).
 
