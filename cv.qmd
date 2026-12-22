@@ -11,7 +11,7 @@ You can download my full CV here: [Download CV (PDF)](files/CV_rownak.pdf){targe
 **The Ohio State University** | Columbus, OH
 
 - Ph.D. in Mechanical Engineering | Jan 2024 to Dec 2026
-  - Dissertation: *Aging-Aware Learning-Based Control for Electrified Powertrains*
+  - Dissertation: *Learning-Based Control: Integrating Energy, Aging, and Emissions Management in Electrified Powertrains*
   - Advisor: [Dr. Qadeer Ahmed](https://car.osu.edu/people/ahmed.358)
 - M.S. in Mechanical Engineering | Dec 2023
   - Thesis: *Uncertainty in Multi-Objective Optimization: Weighted Entropy and Partition-Based Uncertainty Reduction*
